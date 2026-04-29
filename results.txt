@@ -1,0 +1,19 @@
+Prompt Evaluation Results
+-------------------------
+
+Task:
+Explain "Machine Learning" for a school student.
+
+Zero-shot Prompt Result:
+- Response was technically correct
+- Used complex words like "field of computer science"
+- Less suitable for a school-level audience
+
+Few-shot Prompt Result:
+- Used simple language and examples
+- Followed instruction style more closely
+- More consistent and easier to understand
+
+Conclusion:
+Few-shot prompting produced clearer and more user-appropriate responses
+compared to zero-shot prompting for this task.
